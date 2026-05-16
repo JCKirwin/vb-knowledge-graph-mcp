@@ -22,6 +22,7 @@ Thumbs.db
 
 # NuGet
 *.nupkg
+nupkg/
 packages/
 
 # Test artifacts

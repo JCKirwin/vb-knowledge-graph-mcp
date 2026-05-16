@@ -12,7 +12,16 @@
     <Description>MCP server for navigating VB.NET codebases via a Roslyn-backed knowledge graph.</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <RepositoryUrl>https://github.com/JCKirwin/vb-knowledge-graph-mcp</RepositoryUrl>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>vb-knowledge-graph-mcp</ToolCommandName>
+    <PackageId>vb-knowledge-graph-mcp</PackageId>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>mcp;vb.net;roslyn;knowledge-graph;code-navigation</PackageTags>
   </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
 
   <ItemGroup>
     <PackageReference Include="Microsoft.CodeAnalysis.VisualBasic" Version="5.*" />

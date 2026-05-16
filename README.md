@@ -35,6 +35,13 @@ Symbol kinds are searchable individually, edges are queryable both directions (b
 - [.NET 10 SDK](https://dotnet.microsoft.com/download)
 - An MCP-aware client (e.g., [Claude Code](https://claude.com/claude-code))
 
+### Install as a global tool (recommended)
+```bash
+dotnet tool install -g vb-knowledge-graph-mcp
+```
+
+Once installed, the tool is available as `vb-knowledge-graph-mcp` on your PATH.
+
 ### Build from source
 ```bash
 git clone https://github.com/JCKirwin/vb-knowledge-graph-mcp.git
@@ -48,6 +55,18 @@ The binary lands at `bin/Release/net10.0/vb-knowledge-graph.dll`.
 ## Configuration
 
 ### Register with Claude Code (`.mcp.json`)
+
+If installed as a global tool:
+```json
+{
+  "mcpServers": {
+    "vb-knowledge-graph": {
+      "command": "vb-knowledge-graph-mcp",
+      "args": ["--repo-path", "C:/path/to/your/vb-project"]
+    }
+```
+
+If built from source:
 ```json
 {
   "mcpServers": {
