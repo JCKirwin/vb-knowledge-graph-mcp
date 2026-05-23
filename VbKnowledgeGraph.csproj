@@ -6,6 +6,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <RootNamespace>VbKnowledgeGraph</RootNamespace>
+    <DefaultItemExcludes>$(DefaultItemExcludes);tests/**</DefaultItemExcludes>
     <AssemblyName>vb-knowledge-graph</AssemblyName>
     <Version>0.2.0</Version>
     <Authors>J.C. Kirwin</Authors>
