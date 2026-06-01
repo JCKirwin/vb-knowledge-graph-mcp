@@ -338,7 +338,7 @@ public sealed class VbTools
             WHERE s.qualified_name LIKE @pattern AND s.name != @name
             ORDER BY s.qualified_name
             LIMIT @limit
-            """, ("@pattern", $"%{name}%"), ("@name", name));
+            """, ("@pattern", $"%{name}%"), ("@name", name), ("@limit", limit));
 
         if (containingSymbols.Count > 0)
         {
@@ -356,7 +356,7 @@ public sealed class VbTools
             WHERE i.namespace LIKE @pattern
             ORDER BY i.namespace
             LIMIT @limit
-            """, ("@pattern", $"%{name}%"));
+            """, ("@pattern", $"%{name}%"), ("@limit", limit));
 
         if (importRefs.Count > 0)
         {
